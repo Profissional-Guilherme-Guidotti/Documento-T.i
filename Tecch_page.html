@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>TechResolve Marketplace</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+    }
+    header {
+      background: #0a2540;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+    section {
+      display: none;
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    input, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+    }
+    button {
+      background: #0a2540;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+    button.secondary {
+      background: #777;
+    }
+    .card {
+      background: #fff;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ddd;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>TechResolve</h1>
+  <p>Marketplace de Serviços & Soluções Digitais</p>
+</header>
+
+<!-- HOME -->
+<section id="home">
+  <h2>Bem-vindo</h2>
+  <button onclick="mostrarTela('cadastroCliente')">Sou Cliente</button>
+  <button onclick="mostrarTela('cadastroOperador')">Sou Prestador / Solução Digital</button>
+</section>
+
+<!-- CLIENTE -->
+<section id="cadastroCliente">
+  <h2>Cadastro Cliente</h2>
+  <input id="nomeClienteCadastro" placeholder="Nome">
+  <input id="emailClienteCadastro" placeholder="Email">
+  <input id="senhaClienteCadastro" type="password" placeholder="Senha">
+  <button onclick="cadastrarCliente()">Cadastrar</button>
+  <button class="secondary" onclick="mostrarTela('loginCliente')">Já tenho login</button>
+</section>
+
+<section id="loginCliente">
+  <h2>Login Cliente</h2>
+  <input id="emailClienteLogin" placeholder="Email">
+  <input id="senhaClienteLogin" type="password" placeholder="Senha">
+  <button onclick="loginCliente()">Entrar</button>
+  <button class="secondary" onclick="mostrarTela('home')">Voltar</button>
+</section>
+
+<section id="categoriasCliente">
+  <h2>Categorias</h2>
+  <div id="listaCategorias"></div>
+  <hr>
+  <div id="listaItens"></div>
+  <button class="secondary" onclick="logout()">Sair</button>
+</section>
+
+<!-- OPERADOR -->
+<section id="cadastroOperador">
+  <h2>Cadastro Prestador / Solução</h2>
+  <input id="nomeOperador" placeholder="Nome da Empresa ou Profissional">
+  <input id="emailOperador" placeholder="Email">
+  <input id="senhaOperador" type="password" placeholder="Senha">
+  <button onclick="cadastrarOperador()">Cadastrar</button>
+  <button class="secondary" onclick="mostrarTela('loginOperador')">Já tenho login</button>
+</section>
+
+<section id="loginOperador">
+  <h2>Login Prestador</h2>
+  <input id="emailOperadorLogin" placeholder="Email">
+  <input id="senhaOperadorLogin" type="password" placeholder="Senha">
+  <button onclick="loginOperador()">Entrar</button>
+  <button class="secondary" onclick="mostrarTela('home')">Voltar</button>
+</section>
+
+<section id="dashboardOperador">
+  <h2>Dashboard do Prestador</h2>
+
+  <h3>Cadastrar Solução Digital</h3>
+  <input id="tituloSolucao" placeholder="Título">
+  <input id="categoriaSolucao" placeholder="Categoria">
+  <textarea id="descricaoSolucao" placeholder="Descrição"></textarea>
+  <button onclick="cadastrarSolucao()">Cadastrar Solução</button>
+
+  <h3>Cadastrar Serviço</h3>
+  <input id="tituloServico" placeholder="Título">
+  <input id="categoriaServico" placeholder="Categoria">
+  <textarea id="descricaoServico" placeholder="Descrição"></textarea>
+  <button onclick="cadastrarServico()">Cadastrar Serviço</button>
+
+  <button class="secondary" onclick="logout()">Sair</button>
+</section>
+
+<!-- IMPORTAÇÃO DO JS -->
+<script src="app.js"></script>
+</body>
+</html>

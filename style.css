@@ -1,0 +1,177 @@
+/* ==========================
+   RESET BÁSICO
+========================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+  line-height: 1.5;
+}
+
+/* ==========================
+   HEADER
+========================== */
+header {
+  background: #0a2540;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 26px;
+  margin-bottom: 5px;
+}
+
+header p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* ==========================
+   SEÇÕES / TELAS
+========================== */
+section {
+  display: none;
+  max-width: 900px;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* ==========================
+   TÍTULOS
+========================== */
+h2 {
+  margin-bottom: 15px;
+  color: #0a2540;
+}
+
+h3 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #0a2540;
+  font-size: 18px;
+}
+
+/* ==========================
+   INPUTS E TEXTAREA
+========================== */
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #0a2540;
+}
+
+/* ==========================
+   BOTÕES
+========================== */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #0a2540;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-bottom: 10px;
+}
+
+button:hover {
+  background: #123b6d;
+}
+
+button.secondary {
+  background: #6c757d;
+}
+
+button.secondary:hover {
+  background: #5a6268;
+}
+
+/* ==========================
+   CARDS (SERVIÇOS / SOLUÇÕES)
+========================== */
+.card {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+  margin: 10px 0;
+  transition: box-shadow 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h4 {
+  margin-bottom: 5px;
+  color: #0a2540;
+}
+
+.card p {
+  font-size: 14px;
+  color: #444;
+}
+
+/* ==========================
+   LISTA DE CATEGORIAS
+========================== */
+#listaCategorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#listaCategorias button {
+  width: auto;
+  padding: 8px 15px;
+  font-size: 14px;
+}
+
+/* ==========================
+   SEPARADORES
+========================== */
+hr {
+  margin: 25px 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+/* ==========================
+   RESPONSIVO
+========================== */
+@media (max-width: 600px) {
+  section {
+    margin: 15px;
+    padding: 20px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+}
+
